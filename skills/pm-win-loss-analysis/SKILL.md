@@ -8,7 +8,7 @@ description: >-
   rule that win/loss is run by an objective party not involved in the sale, and
   evaluates the buying PROCESS, not the salespeople. Produces a Win/Loss Interview
   Guide and a Win/Loss Findings Report as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Win/Loss Analysis (Framework: Market → Win/Loss Analysis)

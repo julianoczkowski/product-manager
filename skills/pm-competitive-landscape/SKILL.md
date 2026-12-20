@@ -8,7 +8,7 @@ description: >-
   "alternatives", or "where do we play". Includes the Solution Matrix (customer
   impact vs. depth of investment). Produces a Competitive Landscape analysis and a
   Solution Matrix as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Competitive Landscape (Framework: Market → Competitive Landscape)

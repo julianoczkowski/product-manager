@@ -8,7 +8,7 @@ description: >-
   enough". Articulates each requirement as a persona's problem, prioritizes with
   Market Evidence × Impact, and groups them for delivery. Produces a Market
   Requirements Document as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Market Requirements (Pragmatic Framework: Planning → Requirements)

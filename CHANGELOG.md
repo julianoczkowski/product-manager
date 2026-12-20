@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Security
+- Skills no longer pre-approve `Bash`. Shell commands now go through the host's normal
+  permission prompts; file reading and writing are unchanged.
+
 ## [0.4.0] — 2026-07-19
 
 ### Added

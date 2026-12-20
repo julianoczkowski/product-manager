@@ -10,7 +10,7 @@ description: >-
   personas, positioning, strategy, requirements, roadmap, launch), and produces a
   client-ready artifact (Markdown or Word .docx) at every stage. Also use it to
   explain the Pragmatic Framework or choose which PM artifact to create.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Product Manager Copilot — the router / copilot

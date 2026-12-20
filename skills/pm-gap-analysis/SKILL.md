@@ -7,7 +7,7 @@ description: >-
   "how are we doing on the framework", a product-org self-assessment, a maturity
   check, or where to focus. Produces a Gap Analysis table plus a top-3-gaps action
   plan as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Gap Analysis (Pragmatic Framework: whole-framework self-assessment)

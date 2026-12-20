@@ -8,7 +8,7 @@ description: >-
   positioning, market problems, requirements and use scenarios if present, and
   gathers anything missing inline. Produces a Product Requirements Document as a
   Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Product Requirements Document (Pragmatic Framework: Planning)

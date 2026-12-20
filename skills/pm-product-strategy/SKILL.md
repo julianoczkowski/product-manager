@@ -7,7 +7,7 @@ description: >-
   strategy, "where should we invest", "what should we build for whom", focus,
   prioritizing markets, or avoiding a spread-too-thin roadmap. Produces a Strategy
   Matrix as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Product Strategy (Pragmatic Framework: Focus → Market Definition / Product Portfolio)
