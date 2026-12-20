@@ -21,6 +21,8 @@ See `../pm-copilot/references/framework.md` for the primitives used below.
 
 **Requirement form:** *[persona] has [problem, described in a use scenario] with [frequency].*
 **Priority = Market Evidence × Impact** (advanced: × (B + U + C + V) — Buying, Using, Vision, Competitive).
+**Market Evidence** = distinct organisations (distinct users for an internal product) that
+showed the problem, not the number of tickets, calls or notes.
 
 ## Reuse what already exists
 Before gathering inputs, find or resume the **feature dossier** as described in
@@ -72,7 +74,7 @@ Related artifacts: <positioning doc, roadmap, canvas, links>.
 ## 4. Requirements (grouped, prioritized)
 ### GROUP 1 — <group name>
 1. **<Requirement>** — <Persona> has <problem, in a use scenario> with <frequency>.
-   Priority: <evidence> (inputs) × <impact> (impact) = **<priority>**.
+   Priority: <evidence> (organisations) × <impact> (impact) = **<priority>**.
 2. **<Requirement>** — … Priority: … = **<priority>**.
 ### GROUP 2 — <group name>
 1. …

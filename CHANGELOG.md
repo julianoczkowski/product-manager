@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+- Market Evidence now counts distinct organisations (or distinct users for an internal
+  product) instead of every documented occurrence, so one noisy account cannot inflate
+  a problem's priority.
+
 ## [0.4.0] — 2026-07-19
 
 ### Added

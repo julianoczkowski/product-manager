@@ -24,9 +24,10 @@ See `../pm-copilot/references/framework.md`.
 
 ## Prioritize objectively (never High/Med/Low or voting)
 **Priority = Market Evidence × Impact.**
-- **Market Evidence** — a tally of documented occurrences across inputs (discovery
-  interviews, surveys, sales calls, support tickets, win/loss, analyst reports,
-  reviews, usage data). "How many times have we seen it? What % experience it?"
+- **Market Evidence** — the number of distinct organisations (distinct users for an internal
+  product) that showed the problem, across all inputs (discovery interviews, surveys, sales
+  calls, support tickets, win/loss, analyst reports, reviews, usage data). Several tickets,
+  calls or notes from the same one count once. "What % experience it?"
 - **Impact** — an objective 1–5 scale (adapt to your strategy) plus a **99999**
   contractual override:
 
@@ -78,7 +79,7 @@ other artifacts have been created? Are we driven primarily by content or by a ta
 
 **Requirement #1 — <problem>**
 <Persona> has <problem, described in a use scenario> with <frequency>.
-**Priority:** 25 (inputs) × 4 (impact) = 100
+**Priority:** 25 (organisations) × 4 (impact) = 100
 
 **Requirement #2 — <problem>**
 <Persona> has <problem> with <frequency>.
