@@ -9,7 +9,7 @@ description: >-
   Value Capture, sizes the market, runs the Buy/Build/Partner decision, and ends
   in a go/no-go recommendation with quantified risk. Produces a Product Canvas /
   Business Case as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Product Canvas / Business Case (Pragmatic Framework: Business → Business Plan)

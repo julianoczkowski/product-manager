@@ -7,7 +7,7 @@ description: >-
   an internal positioning doc, or a positioning statement. Produces a Positioning
   Document plus a Problem-Oriented Capabilities (POC) worksheet as a Markdown or
   Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Positioning Document (Pragmatic Framework: Planning → Positioning)

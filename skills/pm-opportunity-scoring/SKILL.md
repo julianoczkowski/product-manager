@@ -7,7 +7,7 @@ description: >-
   which idea to pursue, "score these opportunities", prioritize projects/bets,
   or compare options objectively instead of by opinion. Produces an Opportunity
   Scorecard as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Opportunity Scoring (Pragmatic Framework: Focus / Business)

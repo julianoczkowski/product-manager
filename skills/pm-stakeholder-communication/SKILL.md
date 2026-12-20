@@ -8,7 +8,7 @@ description: >-
   Identify→Analyze→Communicate steps, the Influence×Importance matrix, and the four
   metric categories. Produces a Stakeholder Communication Plan and a Status Update
   as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Stakeholder Communications (Pragmatic Framework: Planning → Stakeholder Communications)

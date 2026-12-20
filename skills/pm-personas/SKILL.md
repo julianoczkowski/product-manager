@@ -7,7 +7,7 @@ description: >-
   audience, ICP, or wants to make a persona come alive. Distinguishes the buyer
   (makes/influences the purchase) from the user (uses it daily). Produces a Buyer
   Persona and a User Persona as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Personas (Pragmatic Framework: Planning → Buyer Personas & User Personas)

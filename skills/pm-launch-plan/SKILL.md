@@ -6,7 +6,7 @@ description: >-
   release announcement, or "get sales and marketing ready". Coordinates the Programs
   and Enablement columns of the framework around a market window. Produces a Launch
   Plan as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Launch Plan (Pragmatic Framework: Programs → Launch, + Enablement)

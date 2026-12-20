@@ -7,7 +7,7 @@ description: >-
   Covers MVP done right, themes, the estimation ladder, the market window, and the
   scope/schedule/resources change levers. Produces a Release Charter as a Markdown
   or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Release Plan / Charter (Pragmatic Framework: Roadmap → Release)

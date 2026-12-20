@@ -8,7 +8,7 @@ description: >-
   outside-in rule: build only for problems that are urgent, pervasive, and that
   the market will pay to solve. Produces a Market Discovery Document and a Market
   Problems Table as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Market Problems — discovery & validation (Framework: Market → Market Problems)

@@ -7,7 +7,7 @@ description: >-
   strengths", "why us", "competitive advantage", or "distinctive competence".
   Strategy = intersect market problems with what only you can do. Produces a
   Distinctive Competencies worksheet as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Distinctive Competencies (Framework: Market → Distinctive Competencies)

@@ -7,7 +7,7 @@ description: >-
   "problem statements", or needs to reframe a feature request as a real problem so
   development understands the WHAT (not the HOW). Produces a Use Scenarios document
   as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Use Scenarios (Pragmatic Framework: Planning → Use Scenarios)

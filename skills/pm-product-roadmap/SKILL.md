@@ -7,7 +7,7 @@ description: >-
   wants to align stakeholders on direction (as distinct from a dated release plan).
   Frames outcomes and market problems over time-frames, not features on dates.
   Produces a Product Roadmap as a Markdown or Word .docx artifact.
-allowed-tools: Read, Write, Edit, Bash, Glob, Grep
+allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
 # Product Roadmap (Pragmatic Framework: Focus → Product Roadmap)
