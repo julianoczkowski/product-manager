@@ -97,7 +97,7 @@ Product description ≤50 words. Condense problems to **3–5 problem-oriented c
 - Core: **Priority = Market Evidence × Impact**
 - Advanced (Four Forces): **Priority = Evidence × Impact × (B + U + C + V)** — Buying, Using, Vision, Competitive.
 - **Impact scale (example, 1–5 + override):** 99999 = contractual obligation · 5 = minimum purchase criteria · 4 = potentials lose time/money · 3 = hard to achieve primary goal · 2 = difficulty with non-primary goal · 1 = not in target segment.
-- **Market Evidence** = tally of documented occurrences across inputs (interviews, surveys, sales calls, support tickets, win/loss, analyst reports, reviews, usage data).
+- **Market Evidence** = the number of distinct organisations (distinct users for an internal product) that showed the problem, across all inputs (interviews, surveys, sales calls, support tickets, win/loss, analyst reports, reviews, usage data). Several tickets, calls or notes from the same one count once.
 
 **Strategy Matrix (4×4, forced choice, ≤4 cells):**
 - Columns (what to build): Improve Existing · Add New Options · Offer New Products · Invest in New Technology.

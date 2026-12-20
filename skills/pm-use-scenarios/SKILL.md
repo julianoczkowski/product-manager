@@ -74,7 +74,7 @@ enumerates every interaction in the functional spec (the team's job).
 <A short first-person narrative: the persona's context, the trigger, what they do today,
 and the frustrating current result. Concrete and specific — no ambiguous terms.>
 
-**Market evidence:** <# of documented occurrences across inputs>
+**Market evidence:** <# of distinct organisations or users>
 **Impact:** <1–5 on the impact scale (or 99999 if contractual)>
 
 ## Scenario 2 — <Problem Name>

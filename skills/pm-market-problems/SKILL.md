@@ -107,10 +107,12 @@ your hypothesis).
 
 | Persona | Problem Name (first person) | Market Evidence | Impact (1–5, 99999=contractual) | Priority (Evidence × Impact) | Group |
 | :--- | :--- | ---: | ---: | ---: | :--- |
-| <persona> | "I can't …" | <count of inputs> | <1–5> | <=E×I> | <theme> |
+| <persona> | "I can't …" | <distinct organisations> | <1–5> | <=E×I> | <theme> |
 
-**Market Evidence** = tally of documented occurrences across inputs (interviews, surveys,
-sales calls, support tickets, win/loss, analyst reports, reviews, usage data).
+**Market Evidence** = the number of distinct organisations (distinct users for an internal
+product) that showed the problem, across all inputs (interviews, surveys, sales calls,
+support tickets, win/loss, analyst reports, reviews, usage data). Several tickets, calls
+or notes from the same one count once.
 Sort by Priority descending. Problems that clear urgent + pervasive + willing-to-pay
 become candidate requirements.
 ```
